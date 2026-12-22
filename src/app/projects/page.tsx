@@ -5,7 +5,7 @@ import { ProjectsGrid } from "@/components/projects/projects-grid";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "A filterable grid of things Vaibhav built from problems he noticed, with the why behind each.",
+    "Stuff I built, and why I built it.",
 };
 
 export default function ProjectsPage() {
@@ -16,11 +16,11 @@ export default function ProjectsPage() {
           Projects
         </p>
         <h1 className="mt-4 text-h1 font-serif text-text-hi">
-          Things I built from problems I noticed.
+          Stuff I built because something bugged me.
         </h1>
         <p className="measure mt-5 text-body text-text-mid">
-          Most of these came out of something that annoyed me. Filter by type of
-          work or by domain.
+          Most of these started with something annoying me. Filter by type or
+          domain.
         </p>
       </header>
 

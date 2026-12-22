@@ -311,7 +311,7 @@ function DemoPlaceholder() {
     <div className="frost flex aspect-video w-full flex-col items-center justify-center rounded-xl border border-dashed border-border bg-bg-1 text-center">
       <Play className="size-7 text-text-lo" aria-hidden="true" />
       <p className="mt-3 font-mono text-mono uppercase tracking-wider text-text-lo">
-        Demo walkthrough coming soon
+        Demo video coming soon
       </p>
     </div>
   );
@@ -347,7 +347,7 @@ function ComingSoonTease({ demoUrl }: { demoUrl: string | null }) {
           In private beta
         </p>
         <p className="measure mt-2 text-small text-text-mid">
-          The build is under wraps for now. The live product lives at boxit.best.
+          I&rsquo;m keeping the code private for now. The live product is at boxit.best.
         </p>
         {demoUrl && (
           <a

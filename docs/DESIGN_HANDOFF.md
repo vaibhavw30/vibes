@@ -531,8 +531,8 @@ Server page: `max-w-6xl pt-32 pb-28`, header (eyebrow "Projects", h1 "Things I b
 7. **Footer** (Reveal): domain pills + "Back to all projects".
 
 **StatusBadge:** dot color by status — shipped → `bg-data-pos`, in-progress → `bg-accent`, coming-soon → `bg-text-lo`; label "Shipped/In progress/Coming soon".
-**DemoPlaceholder:** `aspect-video` dashed box, `Play` icon + "Demo walkthrough coming soon" (no videos recorded yet).
-**ComingSoonTease (BoxIt):** `relative overflow-hidden` panel with a decorative redacted-lines backdrop (6 bars at `opacity 0.06`, widths `[92,78,85,64,88,72]%`), a `Lock` badge, "In private beta", a line "The build is under wraps for now. The live product lives at boxit.best.", and a `boxit.best` link. **Never renders repoUrl.** Nothing here exposes internals.
+**DemoPlaceholder:** `aspect-video` dashed box, `Play` icon + "Demo video coming soon" (no videos recorded yet).
+**ComingSoonTease (BoxIt):** `relative overflow-hidden` panel with a decorative redacted-lines backdrop (6 bars at `opacity 0.06`, widths `[92,78,85,64,88,72]%`), a `Lock` badge, "In private beta", a line "I'm keeping the code private for now. The live product is at boxit.best.", and a `boxit.best` link. **Never renders repoUrl.** Nothing here exposes internals.
 
 ### 10.4 About (`app/about/page.tsx`)
 
@@ -941,8 +941,8 @@ Reskin note: copy does **not** change in a reskin. This is the authoritative str
 
 ### B.5 Project detail (structural strings)
 - **All projects** / **Source** / **Visit boxit.best** / **Why I built it** / **Results** / **Stack** / **Back to all projects**
-- DemoPlaceholder: **Demo walkthrough coming soon**
-- BoxIt tease: **In private beta** / *"The build is under wraps for now. The live product lives at boxit.best."* / **boxit.best**
+- DemoPlaceholder: **Demo video coming soon**
+- BoxIt tease: **In private beta** / *"I'm keeping the code private for now. The live product is at boxit.best."* / **boxit.best**
 - Status labels: **Shipped** / **In progress** / **Coming soon**
 - Draft flag tooltip: *"Why is drafted from the repo — pending Vaibhav's review"*
 

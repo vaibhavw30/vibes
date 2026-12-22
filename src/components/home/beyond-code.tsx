@@ -15,7 +15,7 @@ export function BeyondCode() {
       <Reveal>
         <SectionHeading
           eyebrow="Beyond code"
-          title="The rest of it."
+          title="When I'm not coding."
           cta={{ href: "/about", label: "About me" }}
         />
       </Reveal>

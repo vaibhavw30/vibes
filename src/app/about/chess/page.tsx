@@ -5,7 +5,7 @@ import { getChessProfile } from "@/lib/chess";
 
 export const metadata: Metadata = {
   title: "Chess",
-  description: "Rating and recent games, pulled from Chess.com.",
+  description: "My rating and recent games from Chess.com.",
 };
 
 export default async function ChessPage() {
@@ -13,8 +13,8 @@ export default async function ChessPage() {
   return (
     <InterestSubpage
       eyebrow="About · Chess"
-      title="Parked around 1300."
-      intro="I've been stuck near 1300 for a while and I'm stubborn about moving up. Ratings and recent games below, losses included."
+      title="Stuck around 1300."
+      intro="I've been here a while and I'm not letting it go. Ratings and recent games are below, losses included."
     >
       <ChessLive {...profile} />
     </InterestSubpage>

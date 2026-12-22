@@ -5,7 +5,7 @@ import { getRecentFilms } from "@/lib/letterboxd";
 
 export const metadata: Metadata = {
   title: "Movies",
-  description: "Everything I watch, logged on Letterboxd.",
+  description: "Everything I watch, from my Letterboxd.",
 };
 
 export default async function MoviesPage() {
@@ -14,7 +14,7 @@ export default async function MoviesPage() {
     <InterestSubpage
       eyebrow="About · Film"
       title="Everything I watch."
-      intro="I log every film on Letterboxd. The ratings are mine and not always defensible."
+      intro="I log every film on Letterboxd. Don't ask me to defend all the ratings."
     >
       <MoviesGrid films={films} live={live} />
     </InterestSubpage>

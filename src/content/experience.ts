@@ -20,20 +20,20 @@ export const experience: Experience[] = [
   {
     org: "EPIC Lab · Georgia Tech",
     role: "Undergraduate ML Researcher (Prosthesis Team)",
-    timeframe: "Aug 2026 to present",
+    timeframe: "Aug 2026 to Dec 2026",
     typeTag: "Research",
     oneLine:
-      "Train temporal convolutional networks on OpenSim inverse-dynamics targets for a powered knee-and-ankle prosthesis, running inside the real-time control loop on its embedded Linux controller.",
+      "I train temporal convolutional networks on OpenSim inverse-dynamics targets for a powered knee-and-ankle prosthesis. They run inside the real-time control loop on its embedded Linux controller.",
     oneLineStatus: "confirmed",
     status: "current",
   },
   {
     org: "GTSF (Georgia Tech Student Foundation)",
     role: "Quantitative Developer / Analyst",
-    timeframe: "Aug 2026 to present",
+    timeframe: "Aug 2026 to Dec 2026",
     typeTag: "Research",
     oneLine:
-      "Quant developer/analyst on the $3.1M student-managed fund, building backtesting infrastructure and trading strategies.",
+      "I build backtesting infrastructure and trading strategies for the $3.1M student-managed fund.",
     oneLineStatus: "confirmed",
     status: "current",
   },
@@ -43,17 +43,17 @@ export const experience: Experience[] = [
     timeframe: "May 2026 to Aug 2026",
     typeTag: "Internship",
     oneLine:
-      "Owned the agent layer of a data platform University of California campuses run analytics on: 21 MCP tools over a 29,980-node dependency graph, 45x less context per call, and agent reliability raised from 83% to 100%.",
+      "I owned the agent layer of a data platform that University of California campuses run analytics on. I built 21 MCP tools over a 29,980-node dependency graph, cut context per call 45x, and took agent reliability from 83% to 100%.",
     oneLineStatus: "confirmed",
     status: "past",
   },
   {
     org: "Trustworthy Robotics Lab",
     role: "Machine Learning Researcher",
-    timeframe: "Apr 2026 to present",
+    timeframe: "Apr 2026 to Dec 2026",
     typeTag: "Research",
     oneLine:
-      "Feature-engineered truth and other modality directions in LLMs, steering with XGBoost to improve on linear-probe and contrastive-mean-difference baselines.",
+      "I feature-engineered truth and other modality directions in LLMs, then steered with XGBoost to beat linear-probe and contrastive-mean-difference baselines.",
     oneLineStatus: "confirmed",
     status: "current",
   },
@@ -63,7 +63,7 @@ export const experience: Experience[] = [
     timeframe: "Sept 2025 to May 2026",
     typeTag: "Research",
     oneLine:
-      "Trained a supervised CNN in PyTorch on multi-year satellite imagery (macro F1 0.758) and served it from a containerized Flask app on GCP, on a four-person team.",
+      "On a four-person team, I trained a CNN in PyTorch on multi-year satellite imagery (macro F1 0.758) and served it from a containerized Flask app on GCP.",
     oneLineStatus: "confirmed",
     status: "past",
   },
@@ -73,7 +73,7 @@ export const experience: Experience[] = [
     timeframe: "May 2025 to Aug 2025",
     typeTag: "Internship",
     oneLine:
-      "Built a sports prediction app on a four-person team: a multithreaded C++17 service sustaining 50K+ ops/sec at sub-millisecond latency, and a React Native client with 500+ monthly active users.",
+      "Our four-person team built a sports prediction app: a multithreaded C++17 service handling 50K+ ops/sec at sub-millisecond latency, and a React Native client with 500+ monthly active users.",
     oneLineStatus: "confirmed",
     status: "past",
   },
@@ -83,7 +83,7 @@ export const experience: Experience[] = [
     timeframe: "Jun 2024 to Aug 2024",
     typeTag: "Internship",
     oneLine:
-      "Built enterprise applications in Java, Spring Boot, and MySQL for a global Oracle Cloud rollout at an 800+ consultant firm.",
+      "I built enterprise apps in Java, Spring Boot, and MySQL for a global Oracle Cloud rollout at an 800+ consultant firm.",
     oneLineStatus: "confirmed",
     status: "past",
   },

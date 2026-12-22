@@ -17,18 +17,18 @@
 
 /** Lead sentence under the About title. */
 export const aboutLead =
-  "I'm Vaibhav. I build things because I keep noticing problems I want to fix.";
+  "I'm Vaibhav. When something bugs me, I build a thing to fix it.";
 
 /** The through-line, pulled out as a serif aside. Do not turn it into a slogan. */
 export const aboutThroughLine =
-  "Almost everything here started as a problem I ran into myself.";
+  "Most of this started as a problem I ran into myself.";
 
 /** Long-form narrative, paragraph by paragraph. All facts confirmed. */
 export const aboutBody = [
-  "I've been building things since I was a kid and never really stopped. These days that mostly means software.",
-  "At Georgia Tech I study computer science with a math minor, graduating in 2028. My work splits between software engineering, machine learning research, and quant finance, and I like that they keep running into each other. So far that's meant software internships at a sports prediction startup and a data platform, ML infrastructure for satellite imagery, and research on steering truth directions inside language models. Since August I've been a quant on Georgia Tech's $3.1M student-managed fund and a prosthesis researcher at the EPIC lab.",
-  "Away from a screen, most of it comes back to food. I started cooking with whole ingredients, wanted to grow some of them, and ended up with a garden. That led to beekeeping, and the bees led to a farmers' market stall where I talk to strangers about pollinators.",
-  "I debated competitively and got as high as #19 in the country. I play poker and once made the top 30 in my quant club's tournament. I'm around 1300 in chess and stubborn about moving up. There's also basketball, too much fantasy football, and piano.",
+  "I've been building stuff since I was a kid. These days it's mostly software.",
+  "I study CS with a math minor at Georgia Tech, class of 2028. I bounce between software engineering, ML research, and quant finance, and they keep running into each other. So far I've interned at a sports prediction startup and a data platform, built ML infrastructure for satellite imagery, and researched steering truth directions inside language models. Since August I've also been a quant on Georgia Tech's $3.1M student-managed fund and a prosthesis researcher at the EPIC lab.",
+  "Offline, it mostly comes back to food. I started cooking with whole ingredients, wanted to grow some, and ended up with a garden. Then came the bees. Then came a farmers' market stall where I talk to strangers about pollinators.",
+  "I did competitive debate and got as high as #19 in the country. I play poker (made top 30 in my quant club's tournament once) and I'm around 1300 in chess, still grinding. Also basketball, way too much fantasy football, and piano.",
   "I split my time between the Bay Area and Atlanta.",
 ] as const;
 
@@ -47,21 +47,21 @@ export const interests: Interest[] = [
   {
     slug: "movies",
     label: "Film",
-    blurb: "I log everything I watch on Letterboxd. It's the closest thing I keep to a diary.",
+    blurb: "I log everything I watch on Letterboxd. Closest thing I have to a diary.",
     href: "/about/movies",
     live: true,
   },
   {
     slug: "chess",
     label: "Chess",
-    blurb: "Parked around 1300 and stubborn about it.",
+    blurb: "Stuck around 1300. Still trying.",
     href: "/about/chess",
     live: true,
   },
   {
     slug: "cooking",
     label: "Kitchen → garden",
-    blurb: "Whole ingredients, mostly. It's how the garden and the bees started.",
+    blurb: "Mostly whole ingredients. It's how I got into gardening and bees.",
     href: "/about/cooking",
   },
   {
@@ -79,26 +79,26 @@ export const interests: Interest[] = [
   {
     slug: "training",
     label: "Staying active",
-    blurb: "Trying to make the gym a habit. I log it to stay honest.",
+    blurb: "Trying to make the gym a habit. Logging it keeps me honest.",
     href: "/about/training",
     live: true,
   },
   {
     slug: "basketball",
     label: "Basketball",
-    blurb: "Pickup whenever I can find a run.",
+    blurb: "Pickup whenever I find a run.",
     href: null,
   },
   {
     slug: "fantasy",
     label: "Fantasy football",
-    blurb: "I take it more seriously than the standings justify.",
+    blurb: "I care way more than my standings suggest.",
     href: null,
   },
   {
     slug: "piano",
     label: "Piano",
-    blurb: "For when I want to think about nothing.",
+    blurb: "For when I want my brain off.",
     href: null,
   },
 ];

@@ -3,17 +3,17 @@ import { ComingLive, InterestSubpage } from "@/components/about/interest-subpage
 
 export const metadata: Metadata = {
   title: "Cooking",
-  description: "Cooking with whole ingredients, and the garden and beehives it turned into.",
+  description: "I cook with whole ingredients. It turned into a garden and beehives.",
 };
 
 export default function CookingPage() {
   return (
     <InterestSubpage
       eyebrow="About · Kitchen"
-      title="Made from whole ingredients."
-      intro="Cooking with whole ingredients started the chain: a garden, then beehives, then a farmers' market stall. This is the food part."
+      title="Cooking from whole ingredients."
+      intro="This is where it started. Cooking led to a garden, then beehives, then a farmers' market stall. Here's the food part."
     >
-      <ComingLive note="A gallery of things I've actually made goes here: my own photos, not styled. It fills in as I cook." />
+      <ComingLive note="I'll post photos of stuff I've actually made here. No styling. It fills up as I cook." />
     </InterestSubpage>
   );
 }
