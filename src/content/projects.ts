@@ -40,7 +40,7 @@ export const projects: Project[] = [
     typeTag: "Personal",
     domainTags: ["Systems/Backend", "Full-Stack", "Infra/Cloud"],
     role: "Founder / builder",
-    timeframe: "2026 to Dec 2026",
+    timeframe: "2026 to present",
     team: "Solo, over six months",
     stack: [
       "React Native (Expo)",
@@ -237,7 +237,7 @@ export const projects: Project[] = [
     typeTag: "Research",
     domainTags: ["ML/AI", "Applied-Research"],
     role: "Researcher, Trustworthy Robotics Lab",
-    timeframe: "Apr 2026 to Dec 2026",
+    timeframe: "Apr 2026 to present",
     team: "Trustworthy Robotics Lab",
     stack: [
       "Python",
