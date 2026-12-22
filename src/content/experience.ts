@@ -20,7 +20,7 @@ export const experience: Experience[] = [
   {
     org: "EPIC Lab · Georgia Tech",
     role: "Undergraduate ML Researcher (Prosthesis Team)",
-    timeframe: "Aug 2026 to Dec 2026",
+    timeframe: "Aug 2026 to present",
     typeTag: "Research",
     oneLine:
       "I train temporal convolutional networks on OpenSim inverse-dynamics targets for a powered knee-and-ankle prosthesis. They run inside the real-time control loop on its embedded Linux controller.",
@@ -30,7 +30,7 @@ export const experience: Experience[] = [
   {
     org: "GTSF (Georgia Tech Student Foundation)",
     role: "Quantitative Developer / Analyst",
-    timeframe: "Aug 2026 to Dec 2026",
+    timeframe: "Aug 2026 to present",
     typeTag: "Research",
     oneLine:
       "I build backtesting infrastructure and trading strategies for the $3.1M student-managed fund.",
@@ -50,7 +50,7 @@ export const experience: Experience[] = [
   {
     org: "Trustworthy Robotics Lab",
     role: "Machine Learning Researcher",
-    timeframe: "Apr 2026 to Dec 2026",
+    timeframe: "Apr 2026 to present",
     typeTag: "Research",
     oneLine:
       "I feature-engineered truth and other modality directions in LLMs, then steered with XGBoost to beat linear-probe and contrastive-mean-difference baselines.",
