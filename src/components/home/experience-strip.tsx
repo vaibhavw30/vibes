@@ -92,7 +92,7 @@ export function ExperienceStrip() {
   return (
     <section className="mx-auto w-full max-w-6xl px-6 py-24 sm:py-32">
       <Reveal>
-        <SectionHeading eyebrow="Experience" title="Where I've been putting the work." />
+        <SectionHeading eyebrow="Experience" title="Where I've been working." />
       </Reveal>
       {/* Grounded on a frost panel so the timeline reads over the busy painting
           and matches the "surfaces float over sky" language of the other sections. */}

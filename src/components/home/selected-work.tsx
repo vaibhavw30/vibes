@@ -15,7 +15,7 @@ export function SelectedWork() {
       <Reveal>
         <SectionHeading
           eyebrow="Selected work"
-          title="Things I built because I noticed something."
+          title="A few favorites."
           cta={{ href: "/projects", label: "All projects" }}
         />
       </Reveal>

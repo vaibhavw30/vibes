@@ -11,7 +11,7 @@ import { getActivityWeek } from "@/lib/activity";
 
 export const metadata: Metadata = {
   title: "Now",
-  description: "What Vaibhav is building, reading, and thinking about right now.",
+  description: "What I'm working on right now.",
 };
 
 /*
@@ -33,23 +33,22 @@ export default async function NowPage() {
     <main className="mx-auto w-full max-w-3xl px-6 pb-28 pt-32">
       <header>
         <p className="font-mono text-mono uppercase tracking-widest text-text-lo">
-          Now · updated September 2026
+          Now · updated December 2026
         </p>
         <h1 className="mt-4 text-h1 font-serif text-text-hi">
-          What I&rsquo;m on right now.
+          What I&rsquo;m up to.
         </h1>
         <p className="measure mt-5 text-body leading-relaxed text-text-mid">
-          In the{" "}
+          My take on a{" "}
           <a
             href="https://nownownow.com/about"
             target="_blank"
             rel="noreferrer"
             className="text-accent underline-offset-4 hover:underline"
           >
-            now-page
-          </a>{" "}
-          tradition: what I&rsquo;m focused on, hand-written, with some live data
-          underneath.
+            now page
+          </a>
+          . I write the focus part myself, and the cards update on their own.
         </p>
       </header>
 
@@ -76,19 +75,19 @@ export default async function NowPage() {
           </h2>
           <dl className="measure mt-6 space-y-6">
             <FocusRow label="Building">
-              This site (vaibhavwudaru.com), in the open.
+              This site (vaibhavwudaru.com), in public.
             </FocusRow>
             <FocusRow label="Right now">
-              Researching prosthesis control at Georgia Tech&rsquo;s EPIC lab and
-              working as a quant at GTSF, both since August.
+              Prosthesis control research at Georgia Tech&rsquo;s EPIC lab and quant
+              work at GTSF. Started both in August.
             </FocusRow>
-            <FocusRow label="This summer">
-              Interned at DataMorph.ai, building the agent layer of a data
+            <FocusRow label="Summer">
+              I interned at DataMorph.ai and built the agent layer of a data
               platform.
             </FocusRow>
             <FocusRow label="Off-screen">
-              Chess (stuck around 1300 and stubborn about it), cooking out of the
-              garden, and piano.
+              Chess (still stuck around 1300), cooking out of the garden, and
+              piano.
             </FocusRow>
           </dl>
         </section>

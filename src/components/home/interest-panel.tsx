@@ -239,7 +239,7 @@ const INTERESTS: Interest[] = [
     theme: { accent: "#2f7d54", tint: "rgba(47,125,84,0.12)", wash: "rgba(47,125,84,0.07)" },
     Illustration: RookIcon,
     Body: ChessBody,
-    caption: "Around 1300, stubbornly.",
+    caption: "Stuck at 1300ish.",
   },
   {
     id: "film",
@@ -255,7 +255,7 @@ const INTERESTS: Interest[] = [
     },
     Illustration: FilmIcon,
     Body: FilmBody,
-    caption: "Logging everything I watch on Letterboxd.",
+    caption: "I log everything I watch.",
   },
   {
     id: "kitchen",
@@ -266,7 +266,7 @@ const INTERESTS: Interest[] = [
     theme: { accent: "#c0553a", tint: "rgba(192,85,58,0.12)", wash: "rgba(192,85,58,0.07)" },
     Illustration: PotIcon,
     Body: KitchenBody,
-    caption: "Cooking pulled me into a garden, then beekeeping.",
+    caption: "I started cooking, then gardening, then beekeeping.",
   },
   {
     id: "debate",
@@ -277,7 +277,7 @@ const INTERESTS: Interest[] = [
     theme: { accent: "#8a6410", tint: "rgba(138,100,16,0.12)", wash: "rgba(138,100,16,0.08)" },
     Illustration: PodiumIcon,
     Body: DebateBody,
-    caption: "Ranked as high as #19 in the country.",
+    caption: "I peaked at #19 in the country.",
   },
 ];
 

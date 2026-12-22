@@ -6,7 +6,7 @@ import { InterestBoard } from "@/components/about/interest-board";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Builder since childhood, plus cooking, a garden and beehives, chess, poker, debate, and film. The person behind the resume.",
+    "I cook, garden, keep bees, play chess and poker, did debate, and watch a lot of movies.",
 };
 
 /*
@@ -23,7 +23,7 @@ export default function AboutPage() {
           About
         </p>
         <h1 className="mt-4 text-h1 font-serif text-text-hi">
-          The person behind the resume.
+          Me, outside the resume.
         </h1>
         <p className="measure mt-6 text-h3 leading-relaxed text-text-mid">
           {aboutLead}
@@ -60,7 +60,7 @@ export default function AboutPage() {
             Beyond the work
           </p>
           <h2 className="mt-3 text-h2 font-serif text-text-hi">
-            What I get up to otherwise.
+            What else I&rsquo;m into.
           </h2>
         </Reveal>
 
